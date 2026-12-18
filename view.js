@@ -70,7 +70,7 @@ async function preview(hash, password = '') {
     $('list').append(fragment);
     $('locked').hidden = true;
     $('list').hidden = $('copy').hidden = false;
-    $('hint').textContent = '点击网页可在新标签中打开。要还原整组，请将链接粘贴到 Dia 的 GroupShare 扩展中，选择「展开整组」。';
+    $('hint').textContent = '点击网页可在新标签中打开。要还原整组，请将链接粘贴到 Dia 的 Wrap 扩展中，选择「展开整组」。';
     status('');
   } catch {
     if (token !== revision) return;

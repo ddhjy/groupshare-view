@@ -1,4 +1,4 @@
-// Read-only GroupShare link viewer. The URL fragment stays in the browser.
+// Read-only Wrap link viewer. The URL fragment stays in the browser.
 import {payload} from './share-link.js';
 
 const maxBytes = 4 * 1024 * 1024;

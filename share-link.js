@@ -1,7 +1,10 @@
+// The viewer address, the gs2. prefix and the groupshare: Markdown tag keep
+// their names from before the rename to Wrap: shared links, exported files
+// and the hosted viewer all depend on them.
 export const viewer = 'https://ddhjy.github.io/groupshare-view/';
 
 // Markdown editors can escape underscores. Accept escapes only within
-// a complete, single GroupShare payload, never rewrite ordinary URLs.
+// a complete, single Wrap payload, never rewrite ordinary URLs.
 export function payload(value) {
   if (typeof value !== 'string' || value.length > 8 * 1024 * 1024) return '';
   const clean = value.replace(/(?:\\|%5[cC])([_-])/g, '$1');
@@ -20,7 +23,7 @@ export function linkFragment(input) {
 
 export function webLink(hash) {
   const data = payload(hash);
-  if (!data) throw new Error('请使用完整的 GroupShare 链接。');
+  if (!data) throw new Error('请使用完整的 Wrap 链接。');
   return viewer + '#' + data;
 }
 
@@ -31,7 +34,7 @@ export async function copyLink(url, title) {
   if (navigator.clipboard?.write && globalThis.ClipboardItem) {
     const link = document.createElement('a');
     link.href = href;
-    link.textContent = hash.startsWith('enc.') ? 'GroupShare 加密标签组' : title || 'GroupShare 标签组';
+    link.textContent = hash.startsWith('enc.') ? 'Wrap 加密标签组' : title || 'Wrap 标签组';
     try {
       await navigator.clipboard.write([new ClipboardItem({
         'text/plain': new Blob([href], {type:'text/plain'}),

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; img-src data:">
-  <meta name="description" content="在浏览器中查看 GroupShare 分享的标签组，按原有层级打开网页。">
-  <title>GroupShare · 标签组预览</title>
+  <meta name="description" content="在浏览器中查看 Wrap 分享的标签组，按原有层级打开网页。">
+  <title>Wrap · 标签组预览</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./view.css">
   <script type="module" src="./view.js"></script>
@@ -20,7 +20,7 @@
         <rect x="9" y="10" width="18" height="16" rx="4" fill="currentColor"/>
         <path d="M10 14h16" stroke="white"/>
       </g>
-    </svg>GroupShare</span>
+    </svg>Wrap</span>
     <button id="change" hidden>换一个链接</button>
   </header>
   <main>
@@ -29,7 +29,7 @@
       <button id="copy" class="primary" hidden>复制网页链接</button>
     </div>
     <section id="entry" hidden>
-      <label for="input">GroupShare 分享链接</label>
+      <label for="input">Wrap 分享链接</label>
       <textarea id="input" rows="3" spellcheck="false" autocomplete="off" placeholder="粘贴网页链接或旧版扩展链接"></textarea>
       <button class="primary" id="read">预览标签组</button>
     </section>
@@ -41,7 +41,7 @@
     <textarea id="fallback" aria-label="手动复制网页链接" readonly rows="2" hidden></textarea>
     <section id="list" aria-label="组内网页" hidden></section>
     <p id="hint">标签组内容仅在本机解析。请妥善保管包含完整网址和标题的分享链接。</p>
-    <noscript>请在浏览器中启用 JavaScript，或把完整链接粘贴到 GroupShare 扩展的「展开链接」。</noscript>
+    <noscript>请在浏览器中启用 JavaScript，或把完整链接粘贴到 Wrap 扩展的「展开链接」。</noscript>
   </main>
 </body>
 </html>
